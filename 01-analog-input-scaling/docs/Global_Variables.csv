@@ -1,0 +1,4 @@
+Name,Comment,Data Type,Alias,Attribute,Dimension,String Size,Initial Value,Direction,Project Value,Version=2
+(Name),(Comment),(DataType),(Alias),(Attribute),(Dimension),(StringSize),(InitialValue),(Direction),(ProjectValue)
+FLOAT_IN_1,Recieves the raw 0.0 to 10.0 V Level meter signal,REAL,,ReadWrite,,,,Var,
+Tank_Level_cm,Stores scaled tank level measurements in cm (0.0 to 300.0),REAL,,ReadWrite,,,,Var,
