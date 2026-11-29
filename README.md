@@ -9,7 +9,7 @@ End-to-end industrial process control & PLC engineering portfolio built with **A
 | Phase | Branch / Release | Engineering Scope | Status |
 | :--- | :--- | :--- | :--- |
 | **Phase 1** | `v1.0-analog-io` (`main`) | **Analog Measurement & Signal Conditioning:** `0–10 V` Level Transmitter tag mapping (`FLOAT_IN_1`) and linear scaling (`0–300 cm`) using `SCALER`. | **Completed** |
-| **Phase 2** | `feat/flow-and-valve-control` | **Actuator Control & Flow Telemetry:** Scaling Flow Meter (`FLOAT_IN_0`) and modulating proportional Fill Valve (`FLOAT_OUT_0`). | *Planned* |
+| **Phase 2** | `feat/flow-and-valve-control` | **Actuator Control & Flow Telemetry:** Scaling Flow Meter (`FLOAT_IN_0`) and modulating proportional Fill Valve (`FLOAT_OUT_0`). | *Completed* |
 | **Phase 3** | `feat/pid-and-interlocks` | **Closed-Loop PID & Alarm Management:** Implementing `IPIDCONTROLLER`, setpoint tracking (`FLOAT_IN_2`), and High/Low level safety trips. | *Planned* |
 
 ---
